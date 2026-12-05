@@ -1,0 +1,13 @@
+﻿target,setting,n_subjects,n_bootstrap,OOF_mean_DeltaR2,DeltaR2_q025,DeltaR2_q975,fraction_positive,interpretation
+MOCA,S0,341,2000,0.000352690650379,-0.0120844238547,0.0121080708164,0.5015,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+MOCA,S1,341,2000,-0.00228432581052,-0.00671519952087,0.00263248932881,0.1835,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+MOCA,S2,341,2000,0.000102038271719,-0.00682791808395,0.00775033707646,0.5095,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+CMMS,S0,341,2000,-8.42402947399e-09,-1.33991890759e-08,-3.92418703479e-09,0,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+CMMS,S1,341,2000,-1.10664195585e-08,-1.57242442944e-08,-7.43530139809e-09,0,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+CMMS,S2,341,2000,-1.02721059436e-08,-1.48580663877e-08,-6.69071861095e-09,0,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+TASKB,S0,341,2000,-0.00563434384584,-0.0105743690517,-0.00141055534824,0.0045,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+TASKB,S1,341,2000,-0.00473300319922,-0.00859781688534,-0.00094353845409,0.005,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+TASKB,S2,341,2000,-0.00462230528208,-0.00865175525537,-0.000970851616937,0.003,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+Old,S0,341,2000,0.0206775620742,-0.0145460145982,0.0521497814664,0.871,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+Old,S1,341,2000,0.0145483143429,-0.0171023407642,0.0443695910762,0.818,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"
+Old,S2,341,2000,0.0158866414277,-0.0166802051603,0.0465413073532,0.845,"fixed cross-fitted predictions; descriptive only, NOT nested-refit CI"

@@ -1,0 +1,64 @@
+{
+  "hashes": {
+    "Z.csv": "cb9c3bf64dd78496b1bbe3c7b30d9f3ea154a387ef2be91d3ab49472171e0aea",
+    "FC_seed12_BNA246_Z.csv": "09f164593495a3cc9997ee9fed0f812ae37eb9352b11f07a20a2e4886f020a72",
+    "BNA_Yeo8_map": "f2d288cb7fe6fc0a45ff7e2200e060ee1ca7d6683738820a5ac276b3048f3c72",
+    "script": "0d34eaffca26b2a41ac4057feedaf004b52de58be3677ccf220a4831785dec23"
+  },
+  "options": {
+    "targets": [
+      "MOCA",
+      "CMMS",
+      "TASKB",
+      "Old"
+    ],
+    "settings": [
+      "S0",
+      "S1",
+      "S2"
+    ],
+    "repeats": 20,
+    "folds": 5,
+    "inner_folds": 5,
+    "seed": 20261121,
+    "alphas": "[1.00000000e-02 3.16227766e-02 1.00000000e-01 3.16227766e-01\n 1.00000000e+00 3.16227766e+00 1.00000000e+01 3.16227766e+01\n 1.00000000e+02 3.16227766e+02 1.00000000e+03 3.16227766e+03\n 1.00000000e+04 3.16227766e+04 1.00000000e+05 3.16227766e+05\n 1.00000000e+06 3.16227766e+06 1.00000000e+07 3.16227766e+07\n 1.00000000e+08 3.16227766e+08 1.00000000e+09 3.16227766e+09\n 1.00000000e+10]",
+    "bootstrap": 2000,
+    "permutations": 1000,
+    "perm_repeats": 5,
+    "perm_settings": [
+      "S0",
+      "S1",
+      "S2"
+    ],
+    "perm_seed": 404401,
+    "checkpoint_every": 25,
+    "norm_reference_ids": null,
+    "matched_cn_ids": null
+  },
+  "data_QC": {
+    "n_fullbrain_rows": 432,
+    "n_fullbrain_edges": 2952,
+    "fullbrain_mean_Z": -0.0019018764287667045,
+    "fullbrain_sd_Z": 0.998676036616543,
+    "fullbrain_fraction_absZ_gt_1_96": 0.0501684357121349,
+    "n_Yeo8_features": 192,
+    "n_constant_Yeo8_features": 0
+  },
+  "cohort": "CN+SCD+MCI, outcome-specific complete cases",
+  "settings": {
+    "S0": "none",
+    "S1": "age, gender, edu",
+    "S2": "age, gender, edu, CN/SCD/MCI"
+  },
+  "models": {
+    "M0": "only intercept/covariates OLS",
+    "M1": "same unpenalized covariates + Yeo8(192) Ridge"
+  },
+  "permutation": "1000x low-dimensional Freedman-Lane residual shuffle; S2 within-stage; one-sided ΔR2; retune alpha each time; S0/S1 free and exploratory",
+  "warnings": [
+    "Upstream normative CN OOF NOT established",
+    "Changing outcome/model after exploring results does not yield prospectively confirmatory significance",
+    "q10/q90 of repeats are split-sensitivity not confidence intervals",
+    "Bootstrap based on fixed OOF predictions is only descriptive"
+  ]
+}
