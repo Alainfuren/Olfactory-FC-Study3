@@ -1,0 +1,5 @@
+﻿group,n_total,n_Old_S2,n_common,n_excluded,n_missing_Old_analysis,n_missing_age,n_missing_gender,n_missing_edu,n_missing_TASKB
+ALL,432,341,341,91,91,91,91,91,91
+CN,144,100,100,44,44,44,44,44,44
+SCD,144,140,140,4,4,4,4,4,4
+MCI,144,101,101,43,43,43,43,43,43
