@@ -1,0 +1,56 @@
+# Personal/participant-level clinical and imaging data — never commit
+Z.csv
+**/Z.csv
+Z_*.txt
+**/Z_*.txt
+FC_seed12_BNA246*.csv
+**/FC_seed12_BNA246*.csv
+**/*participant_id*.csv
+**/*participants*.csv
+**/*subject_gains*.csv
+**/*subject_predictions*.csv
+**/*OOF_all_repeats*.csv
+**/*OOF_S2*.csv
+**/*OOF_predictions*.csv
+**/*matched_cn_ids*.csv
+**/*norm_reference_ids*.csv
+**/*demographics*.csv
+**/*individual_level*.csv
+
+# Imaging and potentially sensitive raw artifacts
+*.nii
+*.nii.gz
+*.dcm
+*.bval
+*.bvec
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+*.pkl
+*.pickle
+*.rar
+*.zip
+*.7z
+
+# Local environments, run caches, notebooks
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+*.log
+*.tmp
+*.part
+.env
+.env.*
+!*.example
+
+# Do not add unreviewed result matrices automatically
+local_subject_data/
+private/
+raw_data/
+data/
