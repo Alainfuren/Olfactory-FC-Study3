@@ -1,0 +1,73 @@
+﻿representation,feature,group,direction,n_edges_aggregated
+Original66,AM_l-AM_r,PON,signed FC-Z,1
+Original66,AM_l-EC_l,PON,signed FC-Z,1
+Original66,AM_l-EC_r,PON,signed FC-Z,1
+Original66,AM_l-HP_l,BETWEEN,signed FC-Z,1
+Original66,AM_l-HP_r,BETWEEN,signed FC-Z,1
+Original66,AM_l-IN_l,BETWEEN,signed FC-Z,1
+Original66,AM_l-IN_r,BETWEEN,signed FC-Z,1
+Original66,AM_l-OFC_l,BETWEEN,signed FC-Z,1
+Original66,AM_l-OFC_r,BETWEEN,signed FC-Z,1
+Original66,AM_l-Pri_l,PON,signed FC-Z,1
+Original66,AM_l-Pri_r,PON,signed FC-Z,1
+Original66,AM_r-EC_l,PON,signed FC-Z,1
+Original66,AM_r-EC_r,PON,signed FC-Z,1
+Original66,AM_r-HP_l,BETWEEN,signed FC-Z,1
+Original66,AM_r-HP_r,BETWEEN,signed FC-Z,1
+Original66,AM_r-IN_l,BETWEEN,signed FC-Z,1
+Original66,AM_r-IN_r,BETWEEN,signed FC-Z,1
+Original66,AM_r-OFC_l,BETWEEN,signed FC-Z,1
+Original66,AM_r-OFC_r,BETWEEN,signed FC-Z,1
+Original66,AM_r-Pri_l,PON,signed FC-Z,1
+Original66,AM_r-Pri_r,PON,signed FC-Z,1
+Original66,EC_l-EC_r,PON,signed FC-Z,1
+Original66,EC_l-HP_l,BETWEEN,signed FC-Z,1
+Original66,EC_l-HP_r,BETWEEN,signed FC-Z,1
+Original66,EC_l-IN_l,BETWEEN,signed FC-Z,1
+Original66,EC_l-IN_r,BETWEEN,signed FC-Z,1
+Original66,EC_l-OFC_l,BETWEEN,signed FC-Z,1
+Original66,EC_l-OFC_r,BETWEEN,signed FC-Z,1
+Original66,EC_l-Pri_l,PON,signed FC-Z,1
+Original66,EC_l-Pri_r,PON,signed FC-Z,1
+Original66,EC_r-HP_l,BETWEEN,signed FC-Z,1
+Original66,EC_r-HP_r,BETWEEN,signed FC-Z,1
+Original66,EC_r-IN_l,BETWEEN,signed FC-Z,1
+Original66,EC_r-IN_r,BETWEEN,signed FC-Z,1
+Original66,EC_r-OFC_l,BETWEEN,signed FC-Z,1
+Original66,EC_r-OFC_r,BETWEEN,signed FC-Z,1
+Original66,EC_r-Pri_l,PON,signed FC-Z,1
+Original66,EC_r-Pri_r,PON,signed FC-Z,1
+Original66,HP_l-HP_r,HON,signed FC-Z,1
+Original66,HP_l-IN_l,HON,signed FC-Z,1
+Original66,HP_l-IN_r,HON,signed FC-Z,1
+Original66,HP_l-OFC_l,HON,signed FC-Z,1
+Original66,HP_l-OFC_r,HON,signed FC-Z,1
+Original66,HP_l-Pri_l,BETWEEN,signed FC-Z,1
+Original66,HP_l-Pri_r,BETWEEN,signed FC-Z,1
+Original66,HP_r-IN_l,HON,signed FC-Z,1
+Original66,HP_r-IN_r,HON,signed FC-Z,1
+Original66,HP_r-OFC_l,HON,signed FC-Z,1
+Original66,HP_r-OFC_r,HON,signed FC-Z,1
+Original66,HP_r-Pri_l,BETWEEN,signed FC-Z,1
+Original66,HP_r-Pri_r,BETWEEN,signed FC-Z,1
+Original66,IN_l-IN_r,HON,signed FC-Z,1
+Original66,IN_l-OFC_l,HON,signed FC-Z,1
+Original66,IN_l-OFC_r,HON,signed FC-Z,1
+Original66,IN_l-Pri_l,BETWEEN,signed FC-Z,1
+Original66,IN_l-Pri_r,BETWEEN,signed FC-Z,1
+Original66,IN_r-OFC_l,HON,signed FC-Z,1
+Original66,IN_r-OFC_r,HON,signed FC-Z,1
+Original66,IN_r-Pri_l,BETWEEN,signed FC-Z,1
+Original66,IN_r-Pri_r,BETWEEN,signed FC-Z,1
+Original66,OFC_l-OFC_r,HON,signed FC-Z,1
+Original66,OFC_l-Pri_l,BETWEEN,signed FC-Z,1
+Original66,OFC_l-Pri_r,BETWEEN,signed FC-Z,1
+Original66,OFC_r-Pri_l,BETWEEN,signed FC-Z,1
+Original66,OFC_r-Pri_r,BETWEEN,signed FC-Z,1
+Original66,Pri_l-Pri_r,PON,signed FC-Z,1
+Original6,PON_positive,PON,positive FC-Z magnitude,15
+Original6,PON_negative,PON,negative FC-Z magnitude,15
+Original6,HON_positive,HON,positive FC-Z magnitude,15
+Original6,HON_negative,HON,negative FC-Z magnitude,15
+Original6,BETWEEN_positive,BETWEEN,positive FC-Z magnitude,36
+Original6,BETWEEN_negative,BETWEEN,negative FC-Z magnitude,36

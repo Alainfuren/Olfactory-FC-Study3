@@ -1,0 +1,51 @@
+{
+  "input_sha256": "cb9c3bf64dd78496b1bbe3c7b30d9f3ea154a387ef2be91d3ab49472171e0aea",
+  "script_sha256": "6caa1b8988aedfa55c314dd03656a9642c14ac83a72b02b681090a268ccd1de9",
+  "options": {
+    "input": "/path/to/study3/Z.csv",
+    "output": "/path/to/study3/Ridge_Original66_vs_6D_ALL3_outputs",
+    "targets": [
+      "MOCA",
+      "CMMS",
+      "TASKB",
+      "Old"
+    ],
+    "settings": [
+      "S0",
+      "S1",
+      "S2"
+    ],
+    "repeats": 20,
+    "folds": 5,
+    "inner_folds": 5,
+    "seed": 20261121,
+    "alphas": [
+      0.01,
+      0.03162277660168379,
+      0.1,
+      0.31622776601683794,
+      1.0,
+      3.1622776601683795,
+      10.0,
+      31.622776601683793,
+      100.0,
+      316.22776601683796,
+      1000.0,
+      3162.2776601683795,
+      10000.0,
+      31622.776601683792,
+      100000.0,
+      316227.7660168379,
+      1000000.0,
+      3162277.6601683795,
+      10000000.0,
+      31622776.60168379,
+      100000000.0,
+      316227766.01683795,
+      1000000000.0,
+      3162277660.1683793,
+      10000000000.0
+    ]
+  },
+  "note": "Exploratory comparison without formal inference; no permutation or stability testing"
+}
