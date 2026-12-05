@@ -1,0 +1,81 @@
+{
+  "hashes": {
+    "Z.csv": "cb9c3bf64dd78496b1bbe3c7b30d9f3ea154a387ef2be91d3ab49472171e0aea",
+    "FC_seed12_BNA246_Z.csv": "09f164593495a3cc9997ee9fed0f812ae37eb9352b11f07a20a2e4886f020a72",
+    "subregion_func_network_Yeo_updated.csv": "f2d288cb7fe6fc0a45ff7e2200e060ee1ca7d6683738820a5ac276b3048f3c72",
+    "stage2_rank": "cd0656683009d6b3536384cfb2988c5db0c638cf2e012862088b8018ffa3ac09",
+    "stage2_metadata": "2bd2e8e2bbcb0d9823195144397be72ac1dd3b4142628c934f73b7b195570918",
+    "script": "85a94a0a41fb007ae9729173678e67435e296123bf2dcd5d0a613dcf8b853331"
+  },
+  "options": {
+    "settings": [
+      "S2",
+      "S0",
+      "S1"
+    ],
+    "repeats": 20,
+    "folds": 5,
+    "inner_folds": 5,
+    "seed": 20261121,
+    "alphas": [
+      0.01,
+      0.03162277660168379,
+      0.1,
+      0.31622776601683794,
+      1.0,
+      3.1622776601683795,
+      10.0,
+      31.622776601683793,
+      100.0,
+      316.22776601683796,
+      1000.0,
+      3162.2776601683795,
+      10000.0,
+      31622.776601683792,
+      100000.0,
+      316227.7660168379,
+      1000000.0,
+      3162277.6601683795,
+      10000000.0,
+      31622776.60168379,
+      100000000.0,
+      316227766.01683795,
+      1000000000.0,
+      3162277660.1683793,
+      10000000000.0
+    ],
+    "top_networks": 2,
+    "network_min_fraction": 0.6,
+    "bootstrap": 2000,
+    "allow_test_cv_change": false
+  },
+  "stage2_source_dir": "/path/to/study3/Ridge_Yeo8_OLD_12seed_ablation_ALLsettings_outputs",
+  "sample": {
+    "n_all_FCZ": 432,
+    "n_old_complete_cases": 341,
+    "CN": 100,
+    "SCD": 140,
+    "MCI": 101,
+    "fullbrain_Z_sd": 0.998676036616543,
+    "fraction_absZ_gt_1_96": 0.0501684357121349
+  },
+  "selected_seeds": [
+    "Pri_r",
+    "IN_l",
+    "HP_l",
+    "AM_r",
+    "AM_l"
+  ],
+  "scientific_notes": [
+    "Seed selection: S2 median (R2_FULL - R2_without_seed)>0 AND positive repeats >50%; no MAE or top-k gate. This is exploratory, not inferential.",
+    "Level1: FULL 192 vs removing seed-to-Yeo network positive AND negative dimensions, 190.",
+    "Level2: network selection based on layer1 S2 only; compare 192 FULL to -1=191 for each sign.",
+    "All network and direction models use same subject set and same outer folds as stage2; alpha independently inner tuned.",
+    "S0/S1 sensitivity uses the S2-selected seed and network targets; no setting-specific re-selection.",
+    "Twenty repeated CV splits are not independent observations; no inferential seed/network p values.",
+    "Fixed predicted-OOF bootstrap is DESCRIPTIVE, not retrained full-pipeline CI.",
+    "Yeo8 summary direction means magnitude of positive/negative normative FC Z, not FC correlation sign.",
+    "Networks 1-7 Yeo cortex; 8 is subcortical, not an eighth canonical cortical Yeo network.",
+    "All results, including direction selection, are outcome-informed exploratory analyses."
+  ]
+}
