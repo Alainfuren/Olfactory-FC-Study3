@@ -1,0 +1,2 @@
+# V0 — Normative BLR source
+源文件 NM_script_main.py，原始SHA256 ba9040a5f3230aa36b35b6693a896e0fcd1319100e4ae3826ec0073babd56625。仓库副本把硬编码工作路径替换为环境变量 STUDY3_NORMATIVE_WORK_DIR。保留原算法，不宣称已修复上游方法问题。reference与NC2文件分离，受试者实际独立性尚需核查；ROI筛选两次、KNN插补细节须复核。上游训练数据和实际评分文件仅保留本地。

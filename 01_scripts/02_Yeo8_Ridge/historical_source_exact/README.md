@@ -1,0 +1,2 @@
+# Exact archive
+此脚本来自03prediction.rar；SHA256 0d34eaffca26b2a41ac4057feedaf004b52de58be3677ccf220a4831785dec23。先前仓库路径源码与其trimEnd后完全相同，差异为末尾空白，原文件保留不覆盖。复现历史哈希时使用本目录原版。

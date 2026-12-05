@@ -44,3 +44,7 @@
 - 性能指标报告相同外层划分下的配对差值；重复折次不能当独立受试者。额外置换比较须预先明确检验族和限制。
 
 请从 `03_research_logs/PROJECT_STATUS.md` 查看研究当前状态与后续任务。
+
+## 2026-12-06 归档更新
+
+V0–V6脚本及六阶段核心聚合结果已归档。阅读 [跨对话交接入口](03_research_logs/handover/LATEST.md)、[检查点](03_research_logs/checkpoints/2026-12-06_archive_checkpoint.md) 及 [文件校验清单](03_research_logs/ARCHIVE_MANIFEST_20261206.json)。V0/V6为脱敏副本，V1–V5原始脚本可精确追溯。未运行V7，不覆盖历史结果；并未完整上传原始压缩包或所有图表。旧版66/6与192分析的实际实施顺序以历史记录为准。

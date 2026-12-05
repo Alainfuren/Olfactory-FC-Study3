@@ -1,3 +1,11 @@
+# 研究三项目状态 — 2026-12-06
+
+当前以 [最新交接](handover/LATEST.md)、[2026-12-06检查点](checkpoints/2026-12-06_archive_checkpoint.md)、[分析决策](research_decisions/2026-12-06_analysis_and_reporting.md)、[文件清单](ARCHIVE_MANIFEST_20261206.json) 为准。
+
+V0–V6核心代码和结果已建立档案；V7纠正评分后正式重跑未执行。上游常模实际ID审计待完成。不要把历史结果当作最终论文数值。以下保留12月5日状态全文作为历史上下文。
+
+---
+
 # 研究三：项目状态 / handover checkpoint
 
 **检查点日期：2026-12-05**  

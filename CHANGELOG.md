@@ -18,3 +18,8 @@
 - 每次有算法、数据定义、临床评分、CV划分、随机种子或比较家族变化，须新增记录。
 - 不覆盖历史输入、结果或其说明；有错误的版本增加`SUPERSEDED`状态。
 - 未上传的阶段脚本或结果在`03_research_logs/PROJECT_STATUS.md`中留待补充，不能凭文件名杜撰内容。
+
+## 2026-12-06 — Archive continuation
+- Preserve prior commits, V1–V5 exact source (V2 original trailing whitespace restored in separate exact-source directory), V0/V6 privacy-redacted source variants, method READMEs.
+- Archive selected V1–V6 aggregate CSV/metadata, mapping, manuscript text/table extraction, SHA manifest and checkpoint/handover. Verify blob SHA against local selected sources.
+- Old=15 historical results retained; corrected-score V7 not run. No raw participant data or per-person predictions uploaded. Additional aggregate tables/PNG and original DOCX remain local pending review.

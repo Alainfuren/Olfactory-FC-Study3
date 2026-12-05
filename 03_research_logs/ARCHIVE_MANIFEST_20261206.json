@@ -1,0 +1,503 @@
+{
+  "checkpoint": "2026-12-06",
+  "historical_score_status": "Old=15, corrected value=5; not final",
+  "verified_files": [
+    {
+      "path": "01_scripts/01_original66_6D/Ridge_Original66_vs_6D_ALL3.py",
+      "bytes": 13455,
+      "sha256": "6caa1b8988aedfa55c314dd03656a9642c14ac83a72b02b681090a268ccd1de9",
+      "git_sha": "a7161fd4bc66256731439cfb4d7abb3eead95112",
+      "source": "03prediction.rar",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "01_scripts/02_Yeo8_Ridge/historical_source_exact/Ridge_Yeo8_ALL3_M0M1_PERM1000.py",
+      "bytes": 38788,
+      "sha256": "0d34eaffca26b2a41ac4057feedaf004b52de58be3677ccf220a4831785dec23",
+      "git_sha": "dc6a133f1021cc7c4ad64f101f40309941727395",
+      "source": "Ridge_Yeo8_ALL3_M0M1_PERM1000.py",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "01_scripts/03_seed_ablation/Ridge_Yeo8_OLD_12seed_ablation.py",
+      "bytes": 30395,
+      "sha256": "d2e038354df0313f7441dfde2fe86edff669eb0e9d27ab96153513a0466b6ba9",
+      "git_sha": "570e99711eea0fc786acc1f4617e817386e0b9e1",
+      "source": "Ridge_Yeo8_OLD_12seed_ablation.py",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "01_scripts/04_network_direction_ablation/Ridge_Yeo8_OLD_majority_seed_network_ablation.py",
+      "bytes": 45141,
+      "sha256": "85a94a0a41fb007ae9729173678e67435e296123bf2dcd5d0a613dcf8b853331",
+      "git_sha": "b0b4dac55d9e2b7479c67280ca8cfee20548699a",
+      "source": "Ridge_Yeo8_OLD_majority_seed_network_ablation.py",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "01_scripts/05_clinical_association/Ridge_Yeo8_OLD_20features_ANOVA_ANCOVA_associations.py",
+      "bytes": 40453,
+      "sha256": "512c4ae26b66ac6cce986cada3821332f32e1bb3e66d62af5dc603c93a11a2ae",
+      "git_sha": "67fe2fda20273cd42f31e90327b3df625f99deae",
+      "source": "Ridge_Yeo8_OLD_20features_ANOVA_ANCOVA_associations.py",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "01_scripts/02_Yeo8_Ridge/README_Yeo8_Ridge_1000次置换_中文说明.md",
+      "bytes": 8336,
+      "sha256": "bdae4d36c6cc405367dacb3ff6b3ddc99b916d86e1a529e9c8ed1e5877acec8f",
+      "git_sha": "6300f0b353b1f7708f4d4107e05e6f8e3e03bcf3",
+      "source": "README_Yeo8_Ridge_1000次置换_中文说明.md",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "01_scripts/03_seed_ablation/README_Ridge_Yeo8_OLD_12seed_ablation_Ubuntu.md",
+      "bytes": 7860,
+      "sha256": "88e945ff24a0cee1d95431e67c8e1cb2a46c092904a9df2334c6ed3d7f9b879b",
+      "git_sha": "93577831614a4187a38c072b809a5b809e195119",
+      "source": "README_Ridge_Yeo8_OLD_12seed_ablation_Ubuntu.md",
+      "notes": "Local absolute path redacted; original SHA256 e6644ad5bd91d0f4dc7cc06a33ba41532a07ee8f7f613d0d321128045487b921"
+    },
+    {
+      "path": "01_scripts/04_network_direction_ablation/README_Ridge_Yeo8_OLD_majority_seed_network_ablation_Ubuntu.md",
+      "bytes": 6732,
+      "sha256": "43d8ecc177eeb75f48fcbd62b56d2858db122a6ffc5a3bc91a3b1185ee9db38e",
+      "git_sha": "06d728bf59183af5333f451dda333df594c50bb1",
+      "source": "README_Ridge_Yeo8_OLD_majority_seed_network_ablation_Ubuntu.md",
+      "notes": "Local absolute path redacted; original SHA256 fea40ab837f9d9418394f10fe0d9b7e5e08d1b274cdd6ad634b397a0dd35f035"
+    },
+    {
+      "path": "01_scripts/05_clinical_association/README_Ridge_Yeo8_OLD_20features_ANOVA_ANCOVA_Ubuntu.md",
+      "bytes": 5865,
+      "sha256": "d5cc2a0f3b38a68cbb7ebc2a6e2b121a81c5746596cb4075a24c73995aff23ef",
+      "git_sha": "2fcd7e952169dd7f8cb14b2cd781144fa91727e6",
+      "source": "README_Ridge_Yeo8_OLD_20features_ANOVA_ANCOVA_Ubuntu.md",
+      "notes": "Local absolute path redacted; original SHA256 ae370b264ee5aa0d020a01b158dc6156ff35f573a39e31a9de2d048b5243a51e"
+    },
+    {
+      "path": "01_scripts/00_normative_model/NM_script_main.py",
+      "bytes": 8713,
+      "sha256": "734f70344d63c50a05b05b99f71eac2c97153e83ed11a21089f972092d893fa0",
+      "git_sha": "feef8c34e8d21d32b31a597ae8eab941f73bbb06",
+      "source": "NM_script_main.py",
+      "notes": "Redacted local path only; original SHA256 ba9040a5f3230aa36b35b6693a896e0fcd1319100e4ae3826ec0073babd56625"
+    },
+    {
+      "path": "01_scripts/06_followup_24D_TASKB/Ridge_Old_followup.py",
+      "bytes": 38666,
+      "sha256": "8202de4b95217883cf7cc5e70adaa00d2266644cd0b8d158f94500e9319cd855",
+      "git_sha": "8cba2932d51a65605ad7a4a357ef2b45645b491b",
+      "source": "Ridge_Old_followup.py",
+      "notes": "Participant-specific hash removed; original SHA256 b1790dc5ae8e838c365d243424c6a5584d1e420155b7bcdc0781afad8d4e829a; must supply local hash for historical run."
+    },
+    {
+      "path": "02_results/01_original66_6D/00_feature_definitions.csv",
+      "bytes": 3163,
+      "sha256": "1e9c48771e14d8d120f3d759d0244d4a23eb75e34c0558b171e23c0b0ded4533",
+      "git_sha": "879eb15d11db54f6307d26f743d2a25ec7ebfe25",
+      "source": "00_feature_definitions.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/01_original66_6D/00_run_metadata.json",
+      "bytes": 1150,
+      "sha256": "8969ca37b6ab5fdc4037b0c47032c62330e32318f1f8d76fd8a4a8d1116246e8",
+      "git_sha": "ed6dc5766e9803c3436929ce29da63e63643670e",
+      "source": "00_run_metadata.json",
+      "notes": "Local absolute path redacted; original SHA256 e1677db2668dca83ca06df2efae3741a40fc1e39299cf7bda8cb89e32a1d4b83"
+    },
+    {
+      "path": "02_results/01_original66_6D/00_sample_sizes.csv",
+      "bytes": 107,
+      "sha256": "468aa2b6f90642b3bdb6278aecf82583bef51ac67bf6d6306dace724c3dc69ea",
+      "git_sha": "754d1186d3705dd7f87f6aa72429ac3b46abb98c",
+      "source": "00_sample_sizes.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/01_original66_6D/02_Original66_vs_6D_compact.csv",
+      "bytes": 3900,
+      "sha256": "8610deb09ac2eed38f48ae7f960e7e6ee63e122804dc355aa7a8cf90eec23db9",
+      "git_sha": "39aa24ff50493d60b2323b75a8eb334e9da3f933",
+      "source": "02_Original66_vs_6D_compact.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/01_original66_6D/02_Original66_vs_6D_full_summary.csv",
+      "bytes": 9908,
+      "sha256": "d41bd7585922645bc6cbf2cbdeee500f1602ae117559b60d862c204cae64e2eb",
+      "git_sha": "126cf9f8626ca221d58e7262cdc4ea5763161ef0",
+      "source": "02_Original66_vs_6D_full_summary.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/00_BNA246_Yeo8_mapping.csv",
+      "bytes": 1384,
+      "sha256": "a70b6ab81a10f8f24ce38a7c2fcdff50846bd0c787bc25bef9693eeaa9c96e7b",
+      "git_sha": "def8dab88ed1ebaabcdff9815a317a7c01c738ee",
+      "source": "00_BNA246_Yeo8_mapping.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/00_Yeo8_192_feature_definitions.csv",
+      "bytes": 11913,
+      "sha256": "65f3bfb23cc3453c2e8c3245d3795d29027dadf642ae23dbbcc6991c3c912e0c",
+      "git_sha": "1462c405feac3355025e64ea2055e490fd4aba3e",
+      "source": "00_Yeo8_192_feature_definitions.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/00_normative_OOF_audit.json",
+      "bytes": 367,
+      "sha256": "afc9897edc283e73fa4d515e01af6af286b1f9d0d228a54b28456896dab6c47e",
+      "git_sha": "b9dfa8c3c0c6d8822b301c294d20aecf0ae79e03",
+      "source": "00_normative_OOF_audit.json",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/00_run_metadata.json",
+      "bytes": 2318,
+      "sha256": "2767494380fc3ee1c3626337640dd584e8f89f91d7272c36fae134d985299a2e",
+      "git_sha": "672746fa6d23b6b09a78865674d0208e28bfe7e7",
+      "source": "00_run_metadata.json",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/00_sample_sizes.csv",
+      "bytes": 107,
+      "sha256": "468aa2b6f90642b3bdb6278aecf82583bef51ac67bf6d6306dace724c3dc69ea",
+      "git_sha": "754d1186d3705dd7f87f6aa72429ac3b46abb98c",
+      "source": "00_sample_sizes.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/02_Ridge_Yeo8_M0_M1_ALL3_summary.csv",
+      "bytes": 7981,
+      "sha256": "31c4482bb5909953ea1f1fd1967b3eacc924038366c8eeb83af36cde907fe679",
+      "git_sha": "b3ab558195ca3d871ddfbcff4dad6a114e77d8db",
+      "source": "02_Ridge_Yeo8_M0_M1_ALL3_summary.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/02_Ridge_Yeo8_M0_M1_compact_WITH_PERM.csv",
+      "bytes": 2485,
+      "sha256": "74ee673691e1f541e57e21ae584358feb9e16a87dc6e7b903c81aa87d1c3825c",
+      "git_sha": "c010ea48859cbecd86152ebc32a5557f4370081d",
+      "source": "02_Ridge_Yeo8_M0_M1_compact_WITH_PERM.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/03_alpha_stability_summary.csv",
+      "bytes": 724,
+      "sha256": "93ab7e9f53ca791fcfdd49bf9fa64244b71ee89c7ea32d7cbbfc0578c8f20155",
+      "git_sha": "b3fa681446e42f28c06d93f82e4f5168eb52ec4d",
+      "source": "03_alpha_stability_summary.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/04_diagnosis_heldout_diagnostics.csv",
+      "bytes": 3307,
+      "sha256": "91913f4c93c4a6a40f6a3f26eb84ad9a9b9e02301566e69b001d281fb00d9183",
+      "git_sha": "9ce0689c47f8a5f299bb26bb58a8946e2182cb91",
+      "source": "04_diagnosis_heldout_diagnostics.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/05_fixed_OOF_subject_bootstrap_descriptive.csv",
+      "bytes": 1886,
+      "sha256": "1517bf2a45f7f5fd31388d90007d3161dd94984effe57f5f160c163a3f750e04",
+      "git_sha": "65ffd98f0edc66400f7e2a8de5d8e5a026abbab7",
+      "source": "05_fixed_OOF_subject_bootstrap_descriptive.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/06_PERMUTATION_1000_inference.csv",
+      "bytes": 4100,
+      "sha256": "a167e41baab1494ccbdddedc4fcea1bb635f0c7aea73b1b0598cbfa529480e3a",
+      "git_sha": "e5fadd62c8c49941b9c34b0aa89318e5fff3d5a5",
+      "source": "06_PERMUTATION_1000_inference.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/03_seed_ablation/00_run_metadata.json",
+      "bytes": 2103,
+      "sha256": "2bd2e8e2bbcb0d9823195144397be72ac1dd3b4142628c934f73b7b195570918",
+      "git_sha": "2ad6657e3f3fc74a4b60bb879f3b4bbee9bfc714",
+      "source": "00_run_metadata.json",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/03_seed_ablation/00_sample_sizes.csv",
+      "bytes": 133,
+      "sha256": "c945a62352ae2756991ecbc566452c1f40f5f1ecc3ed8f06db452c0f0e17fcc2",
+      "git_sha": "69ca7bbf3b7a7ae64c31f9ea454ea43668c11e29",
+      "source": "00_sample_sizes.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/03_seed_ablation/03_full_model_baseline_summary.csv",
+      "bytes": 1796,
+      "sha256": "4aab641b8e60f6498132ab1f5b8a7b08c92bce054ab7751da495d622446482d7",
+      "git_sha": "66c0cc1dfcf13ec887e210b7811b3d2bbad26123",
+      "source": "03_full_model_baseline_summary.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/03_seed_ablation/03_seed_importance_ranked.csv",
+      "bytes": 18402,
+      "sha256": "cd0656683009d6b3536384cfb2988c5db0c638cf2e012862088b8018ffa3ac09",
+      "git_sha": "be722516263ce6a7186485ade4b7219d0ea9f50f",
+      "source": "03_seed_importance_ranked.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/03_seed_ablation/04_alpha_stability_summary.csv",
+      "bytes": 2242,
+      "sha256": "acdb4af59b400673bd1ff853d973eff3ca2082c276ea73d80b1deb1690eca9ad",
+      "git_sha": "f1441f23dcc7131a6e17462826aa5b9c70f489bb",
+      "source": "04_alpha_stability_summary.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/03_seed_ablation/06_fixed_OOF_bootstrap_descriptive.csv",
+      "bytes": 5263,
+      "sha256": "e95ee79dc6e86fb9013d9c7bc707c9956908118db3a524b54c29e2baccac5df8",
+      "git_sha": "427478b0d2b1ac679432eb2214a2de5b2ee111ca",
+      "source": "06_fixed_OOF_bootstrap_descriptive.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/00_run_metadata.json",
+      "bytes": 2861,
+      "sha256": "7480ae0e3dac5f67d527f153fa7cba0f0ab8a102b965914b039a5d528f07518d",
+      "git_sha": "2a2b5079b88ec8fdeda2cfa6259dbe49ed8b04ea",
+      "source": "00_run_metadata.json",
+      "notes": "Local absolute path redacted; original SHA256 92b5cab16ee4e22e08f7ea592d295a1264dea87a6ec11d9ef67cf6f124e2b885"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/00_sample_sizes.csv",
+      "bytes": 133,
+      "sha256": "c945a62352ae2756991ecbc566452c1f40f5f1ecc3ed8f06db452c0f0e17fcc2",
+      "git_sha": "69ca7bbf3b7a7ae64c31f9ea454ea43668c11e29",
+      "source": "00_sample_sizes.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/00_stage2_FULL_reproduction_audit.csv",
+      "bytes": 163,
+      "sha256": "9fca81d64433be8db1cd41e94c271e5991be413c806e73f59d3f359a2158ab77",
+      "git_sha": "ce3c4d10da75398516a18be0c0c7f9f12bc91429",
+      "source": "00_stage2_FULL_reproduction_audit.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/03_S2_networks_selected_for_direction.csv",
+      "bytes": 7246,
+      "sha256": "ab2e36df7a22f6319e53c734d419ffddff533842f24482aa28059c1d00898fa3",
+      "git_sha": "0c04449fb6002e5b4c372af4015e4f2a4fa0ae59",
+      "source": "03_S2_networks_selected_for_direction.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/02_level1_network_importance_ranked.csv",
+      "bytes": 65036,
+      "sha256": "e89579859bb511e45f955179c2141f0bb162f2cf88d763d4a7745ee9b2b64d92",
+      "git_sha": "03c1a618cec12089507c7fcefa926cdfa1751014",
+      "source": "02_level1_network_importance_ranked.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/04_level2_direction_importance_ranked.csv",
+      "bytes": 33246,
+      "sha256": "dd48ce544d3dd6ebbea3106fa3289c5c611ac1006167d09f3e60670775443e61",
+      "git_sha": "7a4e90a87a343cf184d613900d7f21300f0812ed",
+      "source": "04_level2_direction_importance_ranked.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/03_network_rank_consistency.csv",
+      "bytes": 4825,
+      "sha256": "d089d376d38c116f86c3190e2448c154528539b6275128193dea0cdcb7c27920",
+      "git_sha": "3aff7b0fa4c8bb5c54c3a7511442ffef2a19e780",
+      "source": "03_network_rank_consistency.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/05_clinical_association/00_run_metadata.json",
+      "bytes": 3266,
+      "sha256": "8540790360133bad88cd27bca1bc7bca5db18953886dc1118c6efc01e97d1131",
+      "git_sha": "7edc2a5bcf5a12abd52c45c334694afd5bfe4f6b",
+      "source": "00_run_metadata.json",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/05_clinical_association/00_run_summary.json",
+      "bytes": 553,
+      "sha256": "1c17ec9a1bf82651847f85367a702e617fa5ee49634bd162c17f4a7ebb0ac3ca",
+      "git_sha": "e6b595d167408b56128b1401ced0363683fd9131",
+      "source": "00_run_summary.json",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/05_clinical_association/00_outcome_sample_sizes.csv",
+      "bytes": 418,
+      "sha256": "45149a6dcc4f2f4c102cda38b67f88f8b1b82947d03e1a33d66c3f84d37c5454",
+      "git_sha": "5e48b706bd94111d5ead85bbb8906d8f16d07142",
+      "source": "00_outcome_sample_sizes.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/05_clinical_association/00_selected_20_direction_features.csv",
+      "bytes": 1439,
+      "sha256": "e8904126dc0b3e3a41a2d974ced4a620e2f9ae922ceb8537f7edf7c4a69d7849",
+      "git_sha": "9387a462fa20f08616a0954fd9d7f8be55ede98f",
+      "source": "00_selected_20_direction_features.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/05_clinical_association/01_ANOVA_vs_ANCOVA_20_comparison.csv",
+      "bytes": 11014,
+      "sha256": "619fad8c7e9fababa5b7b1307c0a5f9cae0b86f1b862efb1c43cfe7d6a75e4e6",
+      "git_sha": "89523e41639e260fb5fc857ee10d41d00bd36de3",
+      "source": "01_ANOVA_vs_ANCOVA_20_comparison.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/05_clinical_association/01_ANCOVA_pairwise_HC3_60.csv",
+      "bytes": 9396,
+      "sha256": "2c158f81b9714cc49e40042ee3dbee80405e48acb202eb15910ae3aeab5a2425",
+      "git_sha": "a9c1f1eacd87bb9cb625399a6786794786460cfa",
+      "source": "01_ANCOVA_pairwise_HC3_60.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/05_clinical_association/02_clinical_associations_S2_HC3_FDR180.csv",
+      "bytes": 44265,
+      "sha256": "077dda6a8f5cd0e8501e4806618e59e107bc8947852f9c306591af9c82e6bc02",
+      "git_sha": "98143f3bca1e085a90bb3f8aeed0464336bca175",
+      "source": "02_clinical_associations_S2_HC3_FDR180.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/05_clinical_association/03_OLD_diagnosis_interactions_HC3_FDR20.csv",
+      "bytes": 4703,
+      "sha256": "68a705b3c00e645af4e67cf9c7f9c5648eaed7cc23b7ba63db1e27cdeee4e0cc",
+      "git_sha": "3ee62abe367269e37bd746dec53012db3f6f9089",
+      "source": "03_OLD_diagnosis_interactions_HC3_FDR20.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/READ_ME.txt",
+      "bytes": 3458,
+      "sha256": "ea9f8a696b372e6d9e562bf4ece18b3bdf3016608b6c70543906de61ebae5e67",
+      "git_sha": "cf8a6f2c963e667888146985cc7bc95f0bb611ca",
+      "source": "READ_ME.txt",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/run_info.json",
+      "bytes": 2109,
+      "sha256": "f24deb09e1db060bba0648265649d5b71669814b0c1c5cd439deef8903cd5f66",
+      "git_sha": "977c782562bd22e9f9337efafa1afe5a924d06de",
+      "source": "run_info.json",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/model_metrics.csv",
+      "bytes": 414,
+      "sha256": "c787091fb91591becaab1c9806001ac9cf18a272b00a4aa56e9e9ec97430d37c",
+      "git_sha": "9172593150e91feb97d3b433675b2592a8a33914",
+      "source": "model_metrics.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/route_summary.csv",
+      "bytes": 1741,
+      "sha256": "bc6f824f7427bf29b231a9e34058ba962479b8381a4aaf1038e0a12113b6ae0b",
+      "git_sha": "3d90f4834fbbff5987b7b441fab755f1a0b4bd79",
+      "source": "route_summary.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/paired_repeats.csv",
+      "bytes": 8657,
+      "sha256": "e5ea46a4909856d6470be5c6d0c19589a6f7abc91caf4c970b9ffbc170997455",
+      "git_sha": "d49b9e18fee7b3c5b11c0b38ce9ae5ba6c8b5cdb",
+      "source": "paired_repeats.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/map_benchmark.csv",
+      "bytes": 342,
+      "sha256": "315247fccc8b2adad48abbf78b11c8159d4917393c3d857e236d6352d6f4ad59",
+      "git_sha": "0d47120b6f8186b24f0c15cd0ea1cb74652e1b41",
+      "source": "map_benchmark.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/map_results.csv",
+      "bytes": 2615,
+      "sha256": "1d9d9075b723c5f18e06bb0cc0e84636fa535fbbb98f5e0e0c4f7b0714108dac",
+      "git_sha": "ebbcc9cf3d66d354747278c991c4de5032e3e6d5",
+      "source": "map_results.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/TASKB_conditional_permutation.csv",
+      "bytes": 219,
+      "sha256": "52a8605edeeadb5d5238fd269ef7c2e08904a4ca44a44afc55b7f7ac49af3c49",
+      "git_sha": "fb2b9f95938a69f3e81d77a33af9f869936c1695",
+      "source": "TASKB_conditional_permutation.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/TASKB_permutation_distribution.csv",
+      "bytes": 21863,
+      "sha256": "e69a4dbfc8f10ddf086f7b437d445439f326ce6d9ef5d510d1253c51bd0f3479",
+      "git_sha": "1f195bd4706c192ef1e711c5d91227b429c93e34",
+      "source": "TASKB_permutation_distribution.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/cohort.csv",
+      "bytes": 259,
+      "sha256": "07509c86fb3235a37353db3a1d615fce57a44e0a165f33bf80d8028bac7dd3b4",
+      "git_sha": "36d12df8faf64485da2583bd34e06299e43aee2e",
+      "source": "cohort.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/subject_gains_by_group.csv",
+      "bytes": 1847,
+      "sha256": "8d5578173ba5c8a0237b7ba98ee4fe6d5e870d02eeef68dabf90db0e6e17eff3",
+      "git_sha": "983565dfb3217c1aae4497010f72a1e8b1d50c2d",
+      "source": "subject_gains_by_group.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "02_results/06_followup_24D_TASKB/alpha_new_fits.csv",
+      "bytes": 10875,
+      "sha256": "a1f79c5e1990a00b914e3d4b85d398c14b505ad19bd378672782443eadc90b9a",
+      "git_sha": "77d510181cd1a4f6a9a816c1ceddf200b58c86bf",
+      "source": "alpha_new_fits.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "05_environment/atlas/subregion_func_network_Yeo_updated.csv",
+      "bytes": 8208,
+      "sha256": "f2d288cb7fe6fc0a45ff7e2200e060ee1ca7d6683738820a5ac276b3048f3c72",
+      "git_sha": "7e6b212cb7758543f8ce9681540c50ef33169a61",
+      "source": "subregion_func_network_Yeo_updated.csv",
+      "notes": "Exact source bytes"
+    },
+    {
+      "path": "04_manuscript/drafts/2026-11-23_Methods_Results_historical.md",
+      "bytes": 24797,
+      "sha256": "48e96ac081f8ac093087e4f0a6f4aab1b5b9ca3c29afd565827a94de5419378f",
+      "git_sha": "4406e951d2160c95c5d9d630cb175b8f548f5dd1",
+      "source": "研究三初稿1123.docx",
+      "notes": "Text and table extraction; original DOCX SHA256 0f6d234280406a1eae7319c1a331361e603001ce1f2c150c42f4b2c067981dc1"
+    }
+  ],
+  "verification": "Git tree path and blob SHA matched before documentation commit. Original input checksums are available in stage run metadata. Source files were not changed."
+}
