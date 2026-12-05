@@ -1,0 +1,13 @@
+﻿analysis,domain,n,n_CN,n_SCD,n_MCI
+ANOVA_all,imaging,432,144,144,144
+ANOVA_matched,imaging,341,100,140,101
+ANCOVA,imaging,341,100,140,101
+MOCA,cognition,341,100,140,101
+CMMS,cognition,341,100,140,101
+TASKB,olfaction,341,100,140,101
+Old,olfaction,341,100,140,101
+ln_pTau181V2,plasma,107,22,59,26
+ln_pTau217,plasma,103,21,57,25
+ln_GFAP,plasma,104,22,56,26
+ln_NfL,plasma,104,22,56,26
+ln_Abeta42_40,plasma,103,21,56,26

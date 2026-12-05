@@ -1,0 +1,68 @@
+{
+  "inputs_hashes": {
+    "Z.csv": "cb9c3bf64dd78496b1bbe3c7b30d9f3ea154a387ef2be91d3ab49472171e0aea",
+    "FC_seed12_BNA246_Z.csv": "09f164593495a3cc9997ee9fed0f812ae37eb9352b11f07a20a2e4886f020a72",
+    "subregion_func_network_Yeo_updated.csv": "f2d288cb7fe6fc0a45ff7e2200e060ee1ca7d6683738820a5ac276b3048f3c72",
+    "stage3_selection_hash": "ab2e36df7a22f6319e53c734d419ffddff533842f24482aa28059c1d00898fa3",
+    "stage3_metadata_hash": "92b5cab16ee4e22e08f7ea592d295a1264dea87a6ec11d9ef67cf6f124e2b885",
+    "script": "512c4ae26b66ac6cce986cada3821332f32e1bb3e66d62af5dc603c93a11a2ae"
+  },
+  "selection_rule": "ALL 20 signed features (=positive+negative for all 10 S2 network pairs selected in stage 3)",
+  "selected_features": [
+    "Pri_r|N03|positive",
+    "Pri_r|N03|negative",
+    "Pri_r|N02|positive",
+    "Pri_r|N02|negative",
+    "IN_l|N07|positive",
+    "IN_l|N07|negative",
+    "IN_l|N05|positive",
+    "IN_l|N05|negative",
+    "HP_l|N07|positive",
+    "HP_l|N07|negative",
+    "HP_l|N02|positive",
+    "HP_l|N02|negative",
+    "AM_r|N08|positive",
+    "AM_r|N08|negative",
+    "AM_r|N05|positive",
+    "AM_r|N05|negative",
+    "AM_l|N04|positive",
+    "AM_l|N04|negative",
+    "AM_l|N01|positive",
+    "AM_l|N01|negative"
+  ],
+  "n_all_subjects": 432,
+  "n_all_by_group": {
+    "CN": 144,
+    "SCD": 144,
+    "MCI": 144
+  },
+  "n_ancova_complete": 341,
+  "n_full_sample_ANOVA": 432,
+  "primary_group_ANOVA": "One-way FC metric ~ diagnosis (CN/SCD/MCI), ALL available FC-Z participants, NO covariates; classical F and BH-FDR(20); Welch and HC3 sensitivity",
+  "same_sample_ANOVA_sensitivity": "One-way FC metric ~ diagnosis on ANCOVA age/sex/education complete-case subjects, NO covariates; separates sample-size changes from adjustment",
+  "outcomes": [
+    "MOCA",
+    "CMMS",
+    "TASKB",
+    "Old",
+    "ln_pTau181V2",
+    "ln_pTau217",
+    "ln_GFAP",
+    "ln_NfL",
+    "ln_Abeta42_40"
+  ],
+  "main_group_ANCOVA": "FC metric ~ diagnosis + age + sex + education; HC3 robust F and pairwise contrasts; FDR(20 group tests), FDR(60 pairwise)",
+  "main_association": "outcome ~ FC metric + age + sex + education + diagnosis; robust HC3 standardized beta; FDR(180)",
+  "secondary_interactions": "Old ~ FC metric * diagnosis + age + sex + education; HC3; FDR(20)",
+  "sensitivity": "S1 no diagnosis for association; log1p transformed deviation",
+  "important_cautions": [
+    "Same-sample outcome-informed discovery: statistical P values are exploratory/post-selection, not independent validation.",
+    "One-way ANOVA uses all 432 FC-Z subjects; ANCOVA uses complete age/sex/education subjects (341 in current data). An additional ANOVA on those same 341 people enables a sample-matched comparison.",
+    "ANOVA classical F is sensitive to unequal variances; Welch and HC3 are reported as sensitivity checks.",
+    "Do not decide which analysis is primary based on which produces smaller P values.",
+    "Blood biomarkers have far fewer complete cases; always inspect subgroup N.",
+    "Positive and negative FC-Z features are nonnegative magnitudes; not FC correlation signs.",
+    "Ablation importance is different from adjusted association beta direction.",
+    "Conventional partial eta-squared does not inherit HC3 heteroskedastic robustness."
+  ]
+}

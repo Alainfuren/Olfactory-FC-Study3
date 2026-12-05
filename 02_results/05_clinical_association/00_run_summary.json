@@ -1,0 +1,18 @@
+{
+  "n_selected": 20,
+  "n_network_pairs": 10,
+  "n_ANOVA_all": 20,
+  "n_ANOVA_matched": 20,
+  "n_ancova": 20,
+  "n_ANOVA_fullsample_subjects": 432,
+  "n_ANOVA_completecase_subjects": 341,
+  "n_ANCOVA_subjects": 341,
+  "n_ANOVA_classical_BH_q_lt_05": 0,
+  "n_ANOVA_matched_classical_BH_q_lt_05": 0,
+  "n_clinical_associations": 180,
+  "n_interactions": 20,
+  "n_ancova_BH_q_lt_05": 0,
+  "n_association_global_BH_q_lt_05": 0,
+  "n_interaction_BH_q_lt_05": 0,
+  "note": "Even if q<0.05, this is exploratory/post-selection on the same discovery dataset."
+}
