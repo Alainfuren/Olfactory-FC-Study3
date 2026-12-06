@@ -23,3 +23,9 @@
 - Preserve prior commits, V1–V5 exact source (V2 original trailing whitespace restored in separate exact-source directory), V0/V6 privacy-redacted source variants, method READMEs.
 - Archive selected V1–V6 aggregate CSV/metadata, mapping, manuscript text/table extraction, SHA manifest and checkpoint/handover. Verify blob SHA against local selected sources.
 - Old=15 historical results retained; corrected-score V7 not run. No raw participant data or per-person predictions uploaded. Additional aggregate tables/PNG and original DOCX remain local pending review.
+
+
+## 2026-12-06 — V6 follow-up interpretation (provisional)
+- Reviewed the archived follow-up script, run metadata, aggregate CSVs, original four-stage manuscript framework, and behavioral task description.
+- Added a provisional interpretation memo. Flagged potential TASKB/Old item overlap based on the manuscript scoring definition; requires raw scoring-key verification.
+- No models rerun; no final analysis decisions approved. Old=15 historical outputs remain non-final pending corrected Old=5 refit.
