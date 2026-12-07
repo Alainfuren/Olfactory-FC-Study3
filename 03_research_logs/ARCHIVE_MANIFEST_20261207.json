@@ -1,0 +1,257 @@
+{
+  "archive": "Olfactory-FC-Study3 final five-stage archive",
+  "archive_version": "2026-12-07-final",
+  "archive_date": "2026-12-07",
+  "repository": "Alainfuren/Olfactory-FC-Study3",
+  "branch": "main",
+  "scope": [
+    "Stage 01 Original66 vs 6D",
+    "Stage 02 Yeo8 192-feature Ridge",
+    "Stage 03 12-seed ablation",
+    "Stage 04 seed-network/direction ablation",
+    "Stage 05 24-feature clinical associations"
+  ],
+  "run_inputs_sha256": {
+    "Z.csv": "89d3fdb4bff01a702cf7fec35dff0ef695d1d785b7fd9dc26a119b64568c58bd",
+    "FC_seed12_BNA246_Z.csv": "09f164593495a3cc9997ee9fed0f812ae37eb9352b11f07a20a2e4886f020a72",
+    "subregion_func_network_Yeo_updated.csv": "f2d288cb7fe6fc0a45ff7e2200e060ee1ca7d6683738820a5ac276b3048f3c72"
+  },
+  "scripts": [
+    {
+      "stage": "01",
+      "path": "01_scripts/01_original66_6D/Ridge_Original66_vs_6D_ALL3.py",
+      "sha256": "6caa1b8988aedfa55c314dd03656a9642c14ac83a72b02b681090a268ccd1de9"
+    },
+    {
+      "stage": "02",
+      "path": "01_scripts/02_Yeo8_Ridge/Ridge_Yeo8_ALL3_M0M1_PERM1000.py",
+      "sha256": "da1ccb35802d893020633485a413800ec9b36f1162b3c857c25d238df7da3c8d"
+    },
+    {
+      "stage": "03",
+      "path": "01_scripts/03_seed_ablation/Ridge_Yeo8_OLD_12seed_ablation.py",
+      "sha256": "d2e038354df0313f7441dfde2fe86edff669eb0e9d27ab96153513a0466b6ba9"
+    },
+    {
+      "stage": "04",
+      "path": "01_scripts/04_network_direction_ablation/Ridge_Yeo8_OLD_majority_seed_network_ablation.py",
+      "sha256": "85a94a0a41fb007ae9729173678e67435e296123bf2dcd5d0a613dcf8b853331"
+    },
+    {
+      "stage": "05",
+      "path": "01_scripts/05_clinical_association/Ridge_Yeo8_OLD_clinical_associations_REVISED.py",
+      "sha256": "1bd9a08d42f1715c6106d29c8c36a783267af8a2a9ec4eed3524841ffb2fa071"
+    }
+  ],
+  "result_file_count": 38,
+  "script_file_count": 1,
+  "files": [
+    {
+      "path": "02_results/01_original66_6D/00_feature_definitions.csv",
+      "size_bytes": 3163,
+      "sha256": "1e9c48771e14d8d120f3d759d0244d4a23eb75e34c0558b171e23c0b0ded4533"
+    },
+    {
+      "path": "02_results/01_original66_6D/00_run_metadata.json",
+      "size_bytes": 1143,
+      "sha256": "ded9b33557c50a3f3d8775e82e5a145b81b41bcf9e1f03b36fc739aa36f3c529"
+    },
+    {
+      "path": "02_results/01_original66_6D/00_sample_sizes.csv",
+      "size_bytes": 107,
+      "sha256": "468aa2b6f90642b3bdb6278aecf82583bef51ac67bf6d6306dace724c3dc69ea"
+    },
+    {
+      "path": "02_results/01_original66_6D/02_Original66_vs_6D_compact.csv",
+      "size_bytes": 3905,
+      "sha256": "93bafbbf5aabf14466f0ebb6e39a888e82cfc3f24813b35a16adbcaacf6bf7b3"
+    },
+    {
+      "path": "02_results/01_original66_6D/02_Original66_vs_6D_full_summary.csv",
+      "size_bytes": 9918,
+      "sha256": "14384a4ccdf6ae71a19672a493d613d053c1d586770a459d679253ef0480f077"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/00_Yeo8_192_feature_definitions.csv",
+      "size_bytes": 11913,
+      "sha256": "65f3bfb23cc3453c2e8c3245d3795d29027dadf642ae23dbbcc6991c3c912e0c"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/00_run_metadata.json",
+      "size_bytes": 2318,
+      "sha256": "1909767551ab5ffaae5a247ee7b0d9bc343c05c40091567747d849526a69fec3"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/00_sample_sizes.csv",
+      "size_bytes": 107,
+      "sha256": "468aa2b6f90642b3bdb6278aecf82583bef51ac67bf6d6306dace724c3dc69ea"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/02_Ridge_Yeo8_M0_M1_ALL3_summary.csv",
+      "size_bytes": 7948,
+      "sha256": "e9405e061b3e7aa33914ee2cd0fc200122ffe13c70a6b2b73321018b5310c15d"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/02_Ridge_Yeo8_M0_M1_compact_WITH_PERM.csv",
+      "size_bytes": 2480,
+      "sha256": "798d422a0991ec4fb68d9f299834bbb76ac5aba0d559051bd3dc7f3232a4931c"
+    },
+    {
+      "path": "02_results/02_Yeo8_Ridge/06_PERMUTATION_1000_inference.csv",
+      "size_bytes": 4101,
+      "sha256": "82125e75bcbccaf367dbf744c8159a786a85735ed27c4d264954826a188be939"
+    },
+    {
+      "path": "02_results/03_seed_ablation/00_Yeo8_feature_seed_mapping.csv",
+      "size_bytes": 9268,
+      "sha256": "bc590927ad5d0bd079cca9a9afdfde5c41779deab28e33fa9a9beb93e6a7b60e"
+    },
+    {
+      "path": "02_results/03_seed_ablation/00_run_metadata.json",
+      "size_bytes": 2079,
+      "sha256": "6df8e14fa9a44991563d709362dd4097f66275683ce3e3dbc958ec27fc4cd19f"
+    },
+    {
+      "path": "02_results/03_seed_ablation/00_sample_sizes.csv",
+      "size_bytes": 133,
+      "sha256": "c945a62352ae2756991ecbc566452c1f40f5f1ecc3ed8f06db452c0f0e17fcc2"
+    },
+    {
+      "path": "02_results/03_seed_ablation/03_full_model_baseline_summary.csv",
+      "size_bytes": 988,
+      "sha256": "b138f31a7daeb3fcd962e496ec71fdf1cf4295ffbdda96b95197daa22d9524a3"
+    },
+    {
+      "path": "02_results/03_seed_ablation/03_seed_importance_ranked.csv",
+      "size_bytes": 6617,
+      "sha256": "164033cb6533dffded906a171f175c16d0273ce66c2f4290e47c6eb12b47d9ae"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/00_Yeo8_192_feature_mapping.csv",
+      "size_bytes": 9268,
+      "sha256": "bc590927ad5d0bd079cca9a9afdfde5c41779deab28e33fa9a9beb93e6a7b60e"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/00_run_metadata.json",
+      "size_bytes": 2836,
+      "sha256": "f43f7e94820899f91274ffb8f80756c3fdbc453b5f981f82db01b76dd885f367"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/00_sample_sizes.csv",
+      "size_bytes": 133,
+      "sha256": "c945a62352ae2756991ecbc566452c1f40f5f1ecc3ed8f06db452c0f0e17fcc2"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/00_stage2_FULL_reproduction_audit.csv",
+      "size_bytes": 101,
+      "sha256": "d95f082e278caafea906cfb2a11e1dec5a35ac1695ab73a22acddcad93f75569"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/02_level1_network_importance_ranked.csv",
+      "size_bytes": 26406,
+      "sha256": "5ea8cd3e9d37f11d03f7bc0887ae1281481d6018084ac778e10c3bc82e4cffd9"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/03_S2_networks_selected_for_direction.csv",
+      "size_bytes": 8481,
+      "sha256": "505f40727456b078019d2cb2e9bcc4c26e94dd57ef6bb23d0f6b07b0a416075e"
+    },
+    {
+      "path": "02_results/04_network_direction_ablation/04_level2_direction_importance_ranked.csv",
+      "size_bytes": 13714,
+      "sha256": "fdd183144e2c3f385cfa58c75fc4be599eab0090d1713bf8d0af13401f886e0c"
+    },
+    {
+      "path": "02_results/05_clinical_association/00_all_192_feature_definitions.csv",
+      "size_bytes": 11576,
+      "sha256": "d7d065c1cdacab70af5b2627dba1e40289401f660baa47856dabcd672e49a50a"
+    },
+    {
+      "path": "02_results/05_clinical_association/00_run_metadata.json",
+      "size_bytes": 2786,
+      "sha256": "e4c10b44ccfd28796c42d376ef50456076e351d20a14043286cdde2832d34854"
+    },
+    {
+      "path": "02_results/05_clinical_association/00_sample_sizes.csv",
+      "size_bytes": 314,
+      "sha256": "49716c54dee0c4ab68a69655c2ce36fcae7b81d5278059650f3e96bf3649f2be"
+    },
+    {
+      "path": "02_results/05_clinical_association/00_selected_24_direction_features.csv",
+      "size_bytes": 1133,
+      "sha256": "d204e2415a8ebe24bfd720081f81a0e1897d920c85fc0a59a87bbc130562404b"
+    },
+    {
+      "path": "02_results/05_clinical_association/01_disease_stage_trends_HC3_FDR24.csv",
+      "size_bytes": 8999,
+      "sha256": "67e3437b14231085c42b2c2b5c384e0bd63d5a01be008178981c46df488ef628"
+    },
+    {
+      "path": "02_results/05_clinical_association/02_group_ANCOVA_adjusted_means.csv",
+      "size_bytes": 5128,
+      "sha256": "6d22ba6f450a1b414b53f9c0d61c60d0d37b20b3c3830d965c7319fa63f4bed8"
+    },
+    {
+      "path": "02_results/05_clinical_association/02_group_ANCOVA_HC3_FDR24.csv",
+      "size_bytes": 2531,
+      "sha256": "b5738371221f60263cc0f2854bfaa0a4c3a40a464a1dbc247435302da8790c4f"
+    },
+    {
+      "path": "02_results/05_clinical_association/02_group_ANCOVA_pairwise_HC3_FDR72.csv",
+      "size_bytes": 9830,
+      "sha256": "b7e059cee9f380aaf3ba73979a49457422233439242bd5af3f40e4a389bf6460"
+    },
+    {
+      "path": "02_results/05_clinical_association/03_partial_correlations_overall_FDR.csv",
+      "size_bytes": 13862,
+      "sha256": "6b0be0732c06dace011f2d040622ea021f9a83f3acf6369cc96dd412461d4207"
+    },
+    {
+      "path": "02_results/05_clinical_association/04_partial_correlations_by_diagnosis_FDR.csv",
+      "size_bytes": 42039,
+      "sha256": "aefa0c40885fb23cfa15b4b981e9c037d7ec8cb8b95d2ce4628afffd28fed116"
+    },
+    {
+      "path": "02_results/05_clinical_association/05_overall_clinical_associations_S2_HC3_FDR.csv",
+      "size_bytes": 15902,
+      "sha256": "1e1afd176157c58e7780be651b985552c9b33b5978191a0eb097ee34e9bd9033"
+    },
+    {
+      "path": "02_results/05_clinical_association/06_OLD_target_associations_POSTSELECTION.csv",
+      "size_bytes": 29711,
+      "sha256": "d70d313d3a214b06bd3dfe5c38bc877db77b3e9ef83e596609f17bc0aafcefd2"
+    },
+    {
+      "path": "02_results/05_clinical_association/07_plasma_biomarker_associations_HC3_FDR.csv",
+      "size_bytes": 31931,
+      "sha256": "c172e8f13bc09991c9d78291936ce31e132d8e9126642a63b68ee9af7d550340"
+    },
+    {
+      "path": "02_results/05_clinical_association/08_nominal_or_FDR_significant_results.csv",
+      "size_bytes": 18117,
+      "sha256": "8e3c4580c292bab2ed5378fde4b059668322a1d6f5d012875e5c56b88390db8c"
+    },
+    {
+      "path": "02_results/05_clinical_association/09_run_summary.json",
+      "size_bytes": 900,
+      "sha256": "93a42cfcec342c256bd9e61658721dd5b376b27c3e1b0dc60eb6a3cc46a6c2b2"
+    },
+    {
+      "path": "01_scripts/05_clinical_association/Ridge_Yeo8_OLD_clinical_associations_REVISED.py",
+      "size_bytes": 39670,
+      "sha256": "1bd9a08d42f1715c6106d29c8c36a783267af8a2a9ec4eed3524841ffb2fa071"
+    }
+  ],
+  "privacy": "Aggregate outputs, feature definitions, and run metadata only. No participant-level predictions, aligned clinical rows, subject identifiers, raw input matrices, or imaging files.",
+  "stage05_interpretation": "The 24 selected signed features were selected using Old in the same cohort. All downstream clinical associations are exploratory/post-selection; Old associations are not independent validation.",
+  "source_archives": {
+    "stage01_04_aggregate_bundle_minimal.zip": {
+      "sha256": "e9fdd189e27b2dfd5a1d453c49537e26036f12e87f6e44c21162343f03b0f991",
+      "note": "Only Stage 01-04 aggregate outputs were used; earlier Stage 05 content in this bundle was not used."
+    },
+    "stage05_final_outputs.zip": {
+      "sha256": "02e297e6f6eebd31f2954d7e48db592e56b49bb66563b63d5eac02597f7d3118",
+      "note": "15 aggregate output files corresponding to the final Stage 05 script."
+    }
+  }
+}
