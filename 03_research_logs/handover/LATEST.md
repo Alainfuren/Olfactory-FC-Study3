@@ -1,18 +1,23 @@
-# 研究三跨对话交接入口
+# Research 3 — cross-conversation handover
 
-下次从本文件和 PROJECT_STATUS.md 开始，随后阅读 checkpoints/2026-12-06_archive_checkpoint.md、research_decisions/2026-12-06_analysis_and_reporting.md、research_decisions/2026-12-06_followup_interpretation_provisional.md 和 ARCHIVE_MANIFEST_20261206.json。README和CHANGELOG记录全局背景、版本。
+Start with this file, then read `PROJECT_STATUS.md`, `checkpoints/2026-12-07_final_five_stage_archive.md`, `research_decisions/2026-12-07_final_five_stage_archive.md`, and `ARCHIVE_MANIFEST_20261207.json`.
 
-当前历史结果：V1局部6/66，V2 Yeo192，V3种子，V4网络/方向，V5临床，V6 Global24/TASKB。文件位置按01_scripts和02_results同编号对应。V2运行的精确源码在 historical_source_exact/；原路径仍留存。V0、V6是安全脱敏源码副本，见manifest；原版只在本地。使用V6须在安全本地提供单个受试者哈希，不要提交哈希或个人数据。
+## Current source of truth
 
-论文：04_manuscript/drafts/2026-11-23_Methods_Results_historical.md 为英文初稿文字表格提取，非Word原文件。旧结果尚不能定稿。V6探索性结果使用Old=15；已确认正确值为5，V6不得作为最终证据。
+- The active project archive contains Stages 01–05 only.
+- Stage 01–04 scripts and outputs correspond to the input/script hashes recorded in their run metadata.
+- Stage 05 is the final 24-feature clinical-association analysis. Its script is `01_scripts/05_clinical_association/Ridge_Yeo8_OLD_clinical_associations_REVISED.py`; SHA-256 `1bd9a08d42f1715c6106d29c8c36a783267af8a2a9ec4eed3524841ffb2fa071`. The Stage 05 metadata records the same script hash.
+- The 15 Stage 05 outputs are in `02_results/05_clinical_association/`.
+- Stage 05 feature selection used Old in the same cohort; all downstream associations are exploratory/post-selection and Old is not independent validation.
 
-V6当前暂定解释：Global24与Yeo192表现接近，未显示Yeo网络细分带来稳定额外收益；TASKB条件下仍有小幅影像增量线索，但TASKB/Old评分可能存在项目重叠，需先核对行为评分规则。详见followup_interpretation_provisional.md。此为解释备忘录，不代表研究者已批准修改论文主线。
+## Key sample counts
 
-待办：
-- 核对Old/TASKB/New逐题评分；若TASKB总分包含Old项目，不把它当独立识别协变量。
-- Old由15纠正为5后，重新拟合Old的S2、Yeo192、Global24及行为调整模型和置换；不得复用旧Old OOF。
-- 决定是否进行Global24+网络对比项的分解模型；在正确评分后再决定是否更新Stage2–4。
-- 核对常模fit/train/scored ID与实际FC-Z生成记录、seed/target ROI overlap、alpha边界和缺失批次。
-- 保留全部历史版本和汇总结果；不得上传原始Z.csv、FC矩阵、Excel、逐人OOF、ID或原始影像。
+432 imaging participants; 341 complete clinical cases (CN=100, SCD=140, MCI=101). Biomarker sample sizes vary by marker and are listed in Stage 05 `00_sample_sizes.csv`.
 
-**禁止把历史Old=15的分析与纠正后Old=5的结果混淆。**
+## Data protection
+
+Do not request or commit participant-level predictions, subject IDs, aligned clinical rows, raw Z/FC matrices, raw clinical files or imaging data. Only aggregate outputs and non-identifying metadata belong in GitHub.
+
+## How to continue
+
+For manuscript work, use the current Stage 01–05 result directories and their metadata. Before any new run, record the script version/date/change, input hashes, parameters, sample counts and random seeds. After reviewing the output and privacy, update the manifest and commit only the approved version.

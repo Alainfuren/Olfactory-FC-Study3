@@ -1,6 +1,0 @@
-{
-  "cn_full_normative_oof_verified": false,
-  "risk": "CN subjects may have been fitted within upstream normative reference; supplied Z alone cannot establish OOF provenance",
-  "NM_script_main_py_observation": "Step5 cvfolds=10 validates reference; Step7 full-reference fit/testcov=nc does not ensure matched CN out-of-fold Z",
-  "paired_id_files_provided": false
-}

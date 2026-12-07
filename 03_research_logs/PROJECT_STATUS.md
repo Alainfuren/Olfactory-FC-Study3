@@ -1,44 +1,38 @@
-# 研究三项目状态 — 2026-12-06
+# Research 3 — project status
 
-当前以 [最新交接](handover/LATEST.md)、[2026-12-06检查点](checkpoints/2026-12-06_archive_checkpoint.md)、[分析决策](research_decisions/2026-12-06_analysis_and_reporting.md)、[文件清单](ARCHIVE_MANIFEST_20261206.json) 为准。
+**Status date:** 2026-12-07  
+**Archive version:** `2026-12-07-final`  
+**Current scope:** five completed analysis stages (01–05).
 
-V0–V6核心代码和结果已建立档案；V7纠正评分后正式重跑未执行。上游常模实际ID审计待完成。不要把历史结果当作最终论文数值。以下保留12月5日状态全文作为历史上下文。
+## Current archived analyses
 
----
-
-# 研究三：项目状态 / handover checkpoint
-
-**检查点日期：2026-12-05**  
-**状态：历史研究归档建立；待更正评分后全面复算。**
-
-## 当前研究问题和证据级别
-
-| 研究模块 | 已有的历史描述性结果 | 限制 |
+| Stage | Analysis | Current archived content |
 |---|---|---|
-| 66条嗅觉种子间连接、6维局部摘要 | S2下嗅觉记忆配对ΔR²中位数约−0.00563、−0.00435 | 看到Yeo8结果后补做；不得称为预先选择 |
-| 192维Yeo8总体预测 | 嗅觉记忆S2配对ΔR²中位数约+0.01005；模型R²中位数0.0371 | 绝对表现弱；12项Holm校正p约0.05994；历史得分待更正 |
-| 层级消融 | 右梨状皮层、双侧杏仁核、左岛叶、左海马等被标记为探索性候选 | 同一数据/结局多级筛选，非独立显著脑区 |
-| 阶段4组间和临床关联 | 20项候选指标无FDR显著组差；180项临床回归无全局FDR显著 | 不等于不存在群体差异 |
-| 24维 vs 192维 | 描述性结果差距很小；192维未显示稳定优势 | 更正评分后复算并检验 |
-| 控制TASKB后的影像增量 | 历史值下探索性单侧条件置换p约0.018（未校正） | 仍使用已知有误的15分；不能作为最终证据 |
-| 真实Yeo分区 vs 替代分区 | 39种解剖内替代划分中约15种表现不低于真实Yeo | 非严格空间自相关匹配、仅前5次重复 |
+| 01 | Original66 vs 6D | Aggregate model comparison and run metadata |
+| 02 | Yeo8 Ridge | 192-feature prediction, model summaries and 1000-permutation inference |
+| 03 | Seed ablation | 12-seed ablation summary and rankings |
+| 04 | Network/direction ablation | Seed-network and signed-direction importance summaries |
+| 05 | Clinical associations | Final 24-feature script and its matching 15 aggregate output files |
 
-## 数据版本阻断事项
+## Cohort and feature definitions
 
-**评分纠正**：一名受试者的旧气味正确识别数量，已确认从历史15修正为5。用于对齐的`Ridge_Old_followup.py`有意把它固定回15。因此不允许通过仅修正CSV、继续复用旧OOF预测来宣布完成更正。需要依赖更正后的输入重新生成整套与该结局相关的训练、调参与留出预测；同时核验上游常模输入不变及训练/评分成员记录。
+- Imaging cohort: 432 participants, CN/SCD/MCI = 144/144/144.
+- Complete clinical sample for the principal outcomes: 341, CN/SCD/MCI = 100/140/101.
+- Stage 05 includes MOCA, CMMS, TASKB, Old and five plasma biomarkers where available; biomarker sample sizes are outcome-specific and are listed in `02_results/05_clinical_association/00_sample_sizes.csv`.
+- Yeo8 contains seven cortical networks and one subcortical target grouping. Positive/negative features are magnitudes of positive/negative normative Z deviation.
 
-**不明/待审计**：
-- 每名CN常模Z分数的实际训练和评分来源（按fit_id列出）
-- MRI扫描、任务和FC计算完整元信息
-- 是否已有针对正确嗅觉记忆得分的全部阶段再分析
-- 历史版本之间的输入数据哈希及实际运行时间
+## Stage 05 interpretation boundary
 
-## 下一步任务（按优先级）
-1. 先核实常模评分训练/留出记录，并纠正嗅觉记忆分数。
-2. 在正确结局下重跑最主要的S2临床基线、24维、192维、TASKB调整模型，保留同一外层拆分及分析追踪。
-3. 重新完成各预设置换及明确比较族，谨慎陈述多重检验。
-4. 决定是否重新开展网络消融、替代分区和诊断亚组分析。
-5. 仅上传去标识化聚合结果与逐分析版本元数据；逐人输出只放本地安全目录。
+The 24 selected features are derived from 12 S2-selected seed-network pairs, each represented by positive and negative deviation magnitudes. Because feature selection used Old in the same cohort, all subsequent clinical association analyses are exploratory/post-selection. Old associations are not independent validation. These analyses do not establish causality or clinical utility.
 
-## 交接包要求
-每个可复算分析至少保留 `script.py`、`README.md`、汇总结果CSV（无逐人字段）、`run_metadata.json`（代码版本、参数、文件哈希、样本数量、随机种子）、`environment/requirements`。个人级资料仅在受控服务器保存。
+## Data and version control
+
+The run metadata and archive manifest preserve the source-script and input SHA-256 values. Only aggregate outputs, feature definitions, scripts and non-identifying metadata are included. Participant-level predictions, IDs, aligned clinical rows, raw input matrices and imaging data remain outside GitHub.
+
+## Next work
+
+1. Integrate the five-stage verified results into the manuscript, preserving the exploratory/post-selection evidence boundary.
+2. Review the Stage 05 clinical association tables and decide which results merit main-text vs supplementary presentation.
+3. Any new analysis must be added as a separately versioned stage or analysis branch, with script hash, input hash, run metadata and aggregate-only output review before commit.
+
+See `handover/LATEST.md`, the 2026-12-07 checkpoint and `ARCHIVE_MANIFEST_20261207.json` for handover and file-level provenance.

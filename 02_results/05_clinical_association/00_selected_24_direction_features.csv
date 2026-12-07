@@ -1,0 +1,25 @@
+﻿feature,seed,network,network_name,direction
+IN_l|N07|positive,IN_l,7,Default,positive
+IN_l|N07|negative,IN_l,7,Default,negative
+IN_l|N05|positive,IN_l,5,Limbic,positive
+IN_l|N05|negative,IN_l,5,Limbic,negative
+Pri_r|N03|positive,Pri_r,3,Dorsal Attention,positive
+Pri_r|N03|negative,Pri_r,3,Dorsal Attention,negative
+Pri_r|N02|positive,Pri_r,2,Somatomotor,positive
+Pri_r|N02|negative,Pri_r,2,Somatomotor,negative
+HP_l|N02|positive,HP_l,2,Somatomotor,positive
+HP_l|N02|negative,HP_l,2,Somatomotor,negative
+HP_l|N07|positive,HP_l,7,Default,positive
+HP_l|N07|negative,HP_l,7,Default,negative
+AM_r|N08|positive,AM_r,8,Subcortical,positive
+AM_r|N08|negative,AM_r,8,Subcortical,negative
+AM_r|N05|positive,AM_r,5,Limbic,positive
+AM_r|N05|negative,AM_r,5,Limbic,negative
+AM_l|N04|positive,AM_l,4,Ventral Attention,positive
+AM_l|N04|negative,AM_l,4,Ventral Attention,negative
+AM_l|N01|positive,AM_l,1,Visual,positive
+AM_l|N01|negative,AM_l,1,Visual,negative
+EC_l|N07|positive,EC_l,7,Default,positive
+EC_l|N07|negative,EC_l,7,Default,negative
+EC_l|N06|positive,EC_l,6,Frontoparietal,positive
+EC_l|N06|negative,EC_l,6,Frontoparietal,negative

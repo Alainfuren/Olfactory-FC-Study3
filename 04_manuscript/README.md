@@ -1,10 +1,5 @@
-# Manuscript, tables and figure specifications
+# Manuscript workspace
 
-仅放文字工作稿、汇总表和图例说明；原始受试者影像、扫描截图、个人身份信息不上传。
+The active analysis source of truth is the verified five-stage archive in `02_results/01_original66_6D/` through `02_results/05_clinical_association/`. The previous extracted draft is not retained as a current result document because it predates the present five-stage result set.
 
-论文表述约定：
-- 结局名统一为 **olfactory memory score**（嗅觉记忆得分），定义为正确认出的旧气味数量。代码历史字段可保留`Old`以兼容，但论文读者文本不要混用。
-- 7个Yeo皮层网络与第8个皮层下分组严格区分。
-- `FC-Z positive/negative`是相对预期常模值的偏离方向，不是原始FC的正负。
-- 消融展示模型性能下降后无法被其余特征恢复的预测信息，不等于有因果联系或独立验证。
-- 历史错误分数未纠正前，不把当前模型结果视为正式投稿数值。
+When preparing manuscript text, cite exact output tables and retain the exploratory/post-selection qualification for Stage 05. Do not describe Old associations as independent validation.

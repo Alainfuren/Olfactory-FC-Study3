@@ -1,10 +1,11 @@
-# 运行与环境
-在受控本地数据目录运行，绝对路径按实际环境替换。以下是命令示例，并非本次已执行。
-```bash
-cd /path/to/study3
-python3 -u /path/to/repo/01_scripts/02_Yeo8_Ridge/historical_source_exact/Ridge_Yeo8_ALL3_M0M1_PERM1000.py
-python3 -u /path/to/repo/01_scripts/03_seed_ablation/Ridge_Yeo8_OLD_12seed_ablation.py
-python3 -u /path/to/repo/01_scripts/04_network_direction_ablation/Ridge_Yeo8_OLD_majority_seed_network_ablation.py
-python3 -u /path/to/repo/01_scripts/05_clinical_association/Ridge_Yeo8_OLD_20features_ANOVA_ANCOVA_associations.py
-```
-V6历史运行需原始OOF及原始历史输入匹配，参见脚本 --help 和随附 READ_ME.txt。脱敏副本需在安全本地提供 STUDY3_HISTORICAL_SCORE_ID_HASH 环境变量；不要写入仓库。V0同理需要设置 STUDY3_NORMATIVE_WORK_DIR。不要用V6代替纠正数据后的V7。每次运行记录 Python/BLAS/pip freeze、参数和输入SHA。
+# Ubuntu run and version-control workflow
+
+1. Set the controlled project and data directories.
+2. Run `python3 -u <script> --help` and verify the input/output arguments before execution.
+3. Use a new output directory for each changed script or input version; do not mix results from different runs.
+4. Save a run metadata JSON with script SHA-256, input SHA-256, sample counts, parameters, random seeds and software versions.
+5. Review output columns for participant IDs or participant-level records. Only aggregate outputs may be copied into `02_results/`.
+6. Update the stage README, `CHANGELOG.md`, project status and archive manifest.
+7. Commit only after the script and outputs have been checked against run metadata.
+
+Current Stage 05 script: `01_scripts/05_clinical_association/Ridge_Yeo8_OLD_clinical_associations_REVISED.py`. Its supported arguments are documented by `--help`; the archived output is in `02_results/05_clinical_association/`.

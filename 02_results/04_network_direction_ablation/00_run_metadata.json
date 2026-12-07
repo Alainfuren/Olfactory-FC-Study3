@@ -1,17 +1,15 @@
 {
   "hashes": {
-    "Z.csv": "cb9c3bf64dd78496b1bbe3c7b30d9f3ea154a387ef2be91d3ab49472171e0aea",
+    "Z.csv": "89d3fdb4bff01a702cf7fec35dff0ef695d1d785b7fd9dc26a119b64568c58bd",
     "FC_seed12_BNA246_Z.csv": "09f164593495a3cc9997ee9fed0f812ae37eb9352b11f07a20a2e4886f020a72",
     "subregion_func_network_Yeo_updated.csv": "f2d288cb7fe6fc0a45ff7e2200e060ee1ca7d6683738820a5ac276b3048f3c72",
-    "stage2_rank": "cd0656683009d6b3536384cfb2988c5db0c638cf2e012862088b8018ffa3ac09",
-    "stage2_metadata": "2bd2e8e2bbcb0d9823195144397be72ac1dd3b4142628c934f73b7b195570918",
+    "stage2_rank": "164033cb6533dffded906a171f175c16d0273ce66c2f4290e47c6eb12b47d9ae",
+    "stage2_metadata": "6df8e14fa9a44991563d709362dd4097f66275683ce3e3dbc958ec27fc4cd19f",
     "script": "85a94a0a41fb007ae9729173678e67435e296123bf2dcd5d0a613dcf8b853331"
   },
   "options": {
     "settings": [
-      "S2",
-      "S0",
-      "S1"
+      "S2"
     ],
     "repeats": 20,
     "folds": 5,
@@ -49,7 +47,7 @@
     "bootstrap": 2000,
     "allow_test_cv_change": false
   },
-  "stage2_source_dir": "/path/to/study3/Ridge_Yeo8_OLD_12seed_ablation_ALLsettings_outputs",
+  "stage2_source_dir": "/data/mxf/Ridge_Yeo8_OLD_12seed_ablation_outputs_Old5",
   "sample": {
     "n_all_FCZ": 432,
     "n_old_complete_cases": 341,
@@ -60,11 +58,12 @@
     "fraction_absZ_gt_1_96": 0.0501684357121349
   },
   "selected_seeds": [
-    "Pri_r",
     "IN_l",
+    "Pri_r",
     "HP_l",
     "AM_r",
-    "AM_l"
+    "AM_l",
+    "EC_l"
   ],
   "scientific_notes": [
     "Seed selection: S2 median (R2_FULL - R2_without_seed)>0 AND positive repeats >50%; no MAE or top-k gate. This is exploratory, not inferential.",

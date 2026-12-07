@@ -1,13 +1,13 @@
-# Results: safe, aggregate-only exports
+# Results — aggregate-only archive
 
-这里仅保存已经审核、不含受试者ID或逐人记录的聚合统计结果与元数据。
+The active result set contains only the reviewed aggregate outputs and run metadata for Stages 01–05. No participant-level predictions, subject IDs, aligned clinical rows, raw clinical data, raw Z/FC matrices or imaging files are stored here.
 
-**不允许**：原始临床数据、受试者行级CSV、每人20次折外预测、行级影像FC矩阵、个体连接特征、个体级诊断表、含可识别文件路径/姓名/账号的日志。
+| Stage | Result directory | Core outputs |
+|---|---|---|
+| 01 | `01_original66_6D/` | Feature definitions, sample sizes, compact and full model summaries |
+| 02 | `02_Yeo8_Ridge/` | 192-feature definitions, run metadata, model summaries and 1000-permutation inference |
+| 03 | `03_seed_ablation/` | Feature-to-seed mapping, sample sizes, baseline summary and seed importance ranking |
+| 04 | `04_network_direction_ablation/` | Feature mapping, run metadata, network and direction rankings, selection and reproduction audit |
+| 05 | `05_clinical_association/` | 24-feature definitions, disease-stage trends, ANCOVA, partial correlations, S2 associations, Old post-selection associations and plasma biomarkers |
 
-上传每组结果前请核对：
-1. 正确脚本版本、输入哈希、样本数及种子；
-2. 已知嗅觉记忆得分15→5的历史问题；
-3. 是否含足够小的分组或被试标识（即便文件名是“summary”也需审核）；
-4. 结果是否只能解释为探索性、是否已完成多重校正。
-
-未审核文件不上传。禁止把历史有误结果当作最终结果。
+For each stage, use the script hash and input hashes recorded in `00_run_metadata.json`. Stage 05 is the final 24-feature run described in `01_scripts/05_clinical_association/README.md`.

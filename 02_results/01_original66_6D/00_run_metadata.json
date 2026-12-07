@@ -1,9 +1,9 @@
 {
-  "input_sha256": "cb9c3bf64dd78496b1bbe3c7b30d9f3ea154a387ef2be91d3ab49472171e0aea",
+  "input_sha256": "89d3fdb4bff01a702cf7fec35dff0ef695d1d785b7fd9dc26a119b64568c58bd",
   "script_sha256": "6caa1b8988aedfa55c314dd03656a9642c14ac83a72b02b681090a268ccd1de9",
   "options": {
-    "input": "/path/to/study3/Z.csv",
-    "output": "/path/to/study3/Ridge_Original66_vs_6D_ALL3_outputs",
+    "input": "/data/mxf/Z.csv",
+    "output": "/data/mxf/Ridge_Original66_vs_6D_ALL3_outputs_Old5",
     "targets": [
       "MOCA",
       "CMMS",

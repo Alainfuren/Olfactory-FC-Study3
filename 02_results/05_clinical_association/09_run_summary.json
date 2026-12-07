@@ -1,0 +1,29 @@
+{
+  "n_participants_in_Z": 432,
+  "n_selected_features": 24,
+  "n_primary_outcomes_available": 3,
+  "primary_outcomes_available": [
+    "MOCA",
+    "CMMS",
+    "TASKB"
+  ],
+  "n_biomarkers_available": 5,
+  "biomarkers_available": [
+    "ln_pTau181V2",
+    "ln_pTau217",
+    "ln_GFAP",
+    "ln_NfL",
+    "ln_Abeta42_40"
+  ],
+  "old_outcome_available": true,
+  "n_stage_trend_models": 48,
+  "n_group_ANCOVA_models": 24,
+  "n_overall_partial_correlations": 72,
+  "n_diagnosis_stratified_partial_correlations": 216,
+  "n_S2_models": 72,
+  "n_Old_postselection_correlations": 96,
+  "n_biomarker_models": 120,
+  "n_FDR_significant_in_consolidated_table": 17,
+  "n_nominal_only_in_consolidated_table": 37,
+  "note": "All associations are exploratory/post-selection because the selected FC features were identified using Old in the same cohort. Do not interpret Old associations as independent validation."
+}

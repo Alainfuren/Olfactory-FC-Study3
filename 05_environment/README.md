@@ -1,21 +1,20 @@
 # Ubuntu environment and reproducibility
 
-## 安全的受控数据位置
-脚本默认在包含 `Z.csv`、`FC_seed12_BNA246_Z.csv` 和 `subregion_func_network_Yeo_updated.csv` 的研究服务器目录下运行。**数据文件仅在该服务器存在，不应推送到GitHub。**
+Run scripts on the controlled research server where `Z.csv`, `FC_seed12_BNA246_Z.csv`, `subregion_func_network_Yeo_updated.csv` and the relevant stage outputs are stored. Raw inputs and participant-level outputs must remain outside GitHub.
 
-## 常见运行示例
+The current archived workflow contains Stages 01–05. Use the exact script version in `01_scripts/` and the matching run metadata in `02_results/`; do not substitute a different script with a similar filename. Before each new run, record Python, NumPy, pandas, SciPy, scikit-learn and statsmodels versions, OS/BLAS details, command-line arguments, random seeds and SHA-256 hashes of all inputs.
 
-```bash
-cd /data/mxf
-python3 -u Ridge_Yeo8_ALL3_M0M1_PERM1000.py 2>&1 | tee Ridge_Yeo8_PERM1000.log
-```
+Example setup (adjust paths to the controlled server):
 
 ```bash
-cd /data/mxf
-python3 -u Ridge_Old_followup.py --data-dir /data/mxf 2>&1 | tee Ridge_Old_followup.log
+PROJECT=/data/mxf/Olfactory-FC-Study3-main
+DATA=/data/mxf
+cd "$PROJECT"
+python3 -u 01_scripts/01_original66_6D/Ridge_Original66_vs_6D_ALL3.py --help
+python3 -u 01_scripts/02_Yeo8_Ridge/Ridge_Yeo8_ALL3_M0M1_PERM1000.py --help
+python3 -u 01_scripts/03_seed_ablation/Ridge_Yeo8_OLD_12seed_ablation.py --help
+python3 -u 01_scripts/04_network_direction_ablation/Ridge_Yeo8_OLD_majority_seed_network_ablation.py --help
+python3 -u 01_scripts/05_clinical_association/Ridge_Yeo8_OLD_clinical_associations_REVISED.py --help
 ```
 
-注意：第二个脚本存有历史评分15（正确值5），**仅用于了解历史运行，不应用作修正后正式分析**。执行前请阅读脚本头部和研究日志，避免在已有输出目录混用不同版本。历史输出的可重复性依赖匹配的输入文件哈希和先前的受试者折外预测文件。
-
-## 基础依赖
-Python >=3.9、numpy、pandas、scikit-learn；根据分析阶段可有不同依赖。安装时锁定`pip freeze`及OS/BLAS版本。不要将绝对路径、用户名、密钥或私有数据提交。
+The commands above only display each script’s supported arguments; they do not imply a new analysis run. Do not write absolute personal paths, credentials, subject identifiers or raw data into Git.

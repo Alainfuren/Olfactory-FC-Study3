@@ -1,14 +1,12 @@
 {
   "hashes": {
-    "Z.csv": "cb9c3bf64dd78496b1bbe3c7b30d9f3ea154a387ef2be91d3ab49472171e0aea",
+    "Z.csv": "89d3fdb4bff01a702cf7fec35dff0ef695d1d785b7fd9dc26a119b64568c58bd",
     "FC_seed12_BNA246_Z.csv": "09f164593495a3cc9997ee9fed0f812ae37eb9352b11f07a20a2e4886f020a72",
     "subregion_func_network_Yeo_updated.csv": "f2d288cb7fe6fc0a45ff7e2200e060ee1ca7d6683738820a5ac276b3048f3c72",
     "script": "d2e038354df0313f7441dfde2fe86edff669eb0e9d27ab96153513a0466b6ba9"
   },
   "options": {
     "settings": [
-      "S0",
-      "S1",
       "S2"
     ],
     "repeats": 20,
